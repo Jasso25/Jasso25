@@ -33,7 +33,7 @@ Building technology that brings people together — founder of Jassos Estudios, 
 
 ## 📊 GitHub Stats
 
-![Diego's GitHub stats](https://github-readme-stats.vercel.app/api?username=Jasso25&show_icons=true&theme=tokyonight)
+![Diego's GitHub streak](https://streak-stats.demolab.com?user=Jasso25&theme=tokyonight)
 
 ## 📌 Featured Projects
 
