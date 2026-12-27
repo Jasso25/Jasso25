@@ -1,10 +1,16 @@
 # Hi 👋, I'm Diego Jasso
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Data+Analyst;CS50+Harvard+Student;Building+Oasis+%F0%9F%92%99;AI+Agents+%26+Startups" alt="Typing SVG" />
+</p>
+
 ### Data Analyst · CS50 Harvard Student
 
 📍 Chihuahua, Mexico
 
 Building technology that brings people together — founder of Jassos Estudios, creators of Oasis, a safe place where teenagers find everyday tools for anxiety and depression.
+
+🤖 Exploring AI agents, data and technology that brings people together.
 
 ## 🚀 About Me
 
@@ -15,19 +21,15 @@ Building technology that brings people together — founder of Jassos Estudios, 
 
 ## 🤝 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-soijasso25-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/soijasso25)
-[![Instagram](https://img.shields.io/badge/Instagram-jassosestudiosmx-E4405F?style=flat&logo=instagram)](https://www.instagram.com/jassosestudiosmx/)
+<a href="https://www.linkedin.com/in/soijasso25"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="28" alt="LinkedIn" /></a> [LinkedIn @soijasso25](https://www.linkedin.com/in/soijasso25)
+
+<a href="https://www.instagram.com/soijasso/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/instagram.svg" width="28" alt="Instagram" /></a> [Instagram @soijasso](https://www.instagram.com/soijasso/)
+
+<a href="https://www.instagram.com/jassosestudiosmx/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/instagram.svg" width="28" alt="Instagram" /></a> [Instagram @jassosestudiosmx](https://www.instagram.com/jassosestudiosmx/)
 
 ## 💻 Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" alt="MySQL" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML5" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS3" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" alt="Git" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" alt="GitHub" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" alt="Firebase" />
 
 ## 📊 GitHub Stats
 
@@ -35,6 +37,7 @@ Building technology that brings people together — founder of Jassos Estudios, 
 
 ## 📌 Featured Projects
 
-- 🎓 [cs50-harvard](https://github.com/Jasso25/cs50-harvard) — Harvard CS50 coursework and projects
+- 🎓 [CS50-HARVARD](https://github.com/Jasso25/CS50-HARVARD) — Harvard CS50 coursework and projects
 - 🌌 [Tahoe-Space](https://github.com/Jasso25/Tahoe-Space) — Tahoe Space, by Diego Jasso
+- 🏆 [Meta-Hackathon](https://github.com/Jasso25/Meta-Hackathon) — Meta Hackathon projects — Oasis Circles (Toc)
 - 💙 [oasis-acceso-anticipado](https://github.com/Jasso25/oasis-acceso-anticipado) — Oasis early access
